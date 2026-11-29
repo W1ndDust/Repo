@@ -220,6 +220,23 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
  安装或使用后出现问题（安全模式、应用闪退、设置无法进入等）请自行卸载，使用风险自负。
  仅供自用，不推荐安装。
 
+Package: com.tigisoftware.filza64bit
+Name: Filza File Manager 64-bit
+Version: 5.0.1-6
+Architecture: iphoneos-arm64e
+Section: Application
+Maintainer: TIGI Software
+Author: TIGI Software
+Depends: firmware (>= 15.0)
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Filename: ./debs/com.tigisoftware.filza64bit_5.0.1-6_iphoneos-arm64e.deb
+Size: 12411158
+Installed-Size: 32472
+MD5sum: b58a9c584b40fcec8c0c883b11b6a135
+SHA1: d4cf7c205d061bdd32560c1e78fba8fc99ade1cf
+SHA256: 63ec3ff8f23f30c8b8bd5af7628b78affc75b8f905872c096f6fb339aa7dce2f
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
+
 Package: com.opa334.altlist
 Name: AltList
 Version: 1.0.11

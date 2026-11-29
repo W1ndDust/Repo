@@ -20,5 +20,6 @@
   "com.roothide.manager": "System",
   "com.nightwind.rootless-patcher": "System",
   "cn.zqbb.inject.manager": "System",
-  "apt.tinyapps.Renet": "System"
+  "apt.tinyapps.Renet": "System",
+  "com.tigisoftware.filza64bit": "Application"
 }

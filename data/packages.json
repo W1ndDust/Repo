@@ -13,11 +13,11 @@
     "labels": {}
   },
   "stats": {
-    "total": 32,
+    "total": 33,
     "by_section": {
       "RootLess Packages": 1,
       "RootHide Packages": 11,
-      "Application": 0,
+      "Application": 1,
       "System": 16,
       "TrollStore": 4
     }
@@ -192,6 +192,29 @@
       "sha256": "2ad508e4917be3387a0f3bba119c16d0ac4a1e299bf0b8b6d9b7d172d9df2962",
       "homepage": "",
       "changelog": "depictions/changelogs/com.mlgm.filzacrack.md"
+    },
+    {
+      "package": "com.tigisoftware.filza64bit",
+      "slug": "com.tigisoftware.filza64bit",
+      "name": "Filza File Manager 64-bit",
+      "version": "5.0.1-6",
+      "architecture": "iphoneos-arm64e",
+      "section": "Application",
+      "env": "Application",
+      "section_label": "Application",
+      "summary": "File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices",
+      "description": "",
+      "maintainer": "TIGI Software",
+      "author": "TIGI Software",
+      "depends": [
+        "firmware (>= 15.0)"
+      ],
+      "filename": "debs/com.tigisoftware.filza64bit_5.0.1-6_iphoneos-arm64e.deb",
+      "size": 12411158,
+      "size_label": "11.8 MB",
+      "sha256": "63ec3ff8f23f30c8b8bd5af7628b78affc75b8f905872c096f6fb339aa7dce2f",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.tigisoftware.filza64bit.md"
     },
     {
       "package": "com.mlgm.filzapatch",
