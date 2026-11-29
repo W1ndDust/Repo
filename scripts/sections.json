@@ -1,5 +1,5 @@
 {
-  "com.wcplugins.tweak.roothide": "RootHide",
+  "com.wcplugins.tweak.roothide": "Tools",
   "org.coolstar.libhooker": "System",
   "ellekit": "System",
   "cn.zqbb.jailfools": "TrollStore",
@@ -39,5 +39,15 @@
   "com.hx.wn": "半生华年 [一切从简]",
   "com.hx.120": "半生华年 [一切从简]",
   "com.cliptools.tewak": "半生华年 [一切从简]",
-  "com.dynamicx.tweak": "半生华年 [一切从简]"
+  "com.dynamicx.tweak": "半生华年 [一切从简]",
+  "com.mlgm.airdropx": "Tools",
+  "com.iosdump.appdata": "Tools",
+  "com.mlgm.filzacrack": "Tools",
+  "com.mlgm.filzapatch": "Tools",
+  "com.82flex.noredirect": "Tools",
+  "com.nicksworks.roadrunnerreborn": "Tools",
+  "cn.llld.settingsudid": "Tools",
+  "com.mallin.tunnelsharevpn": "Tools",
+  "iya.banana.vehiclemotioncues": "Tools",
+  "com.huayuarc.insulation": "Tools"
 }
