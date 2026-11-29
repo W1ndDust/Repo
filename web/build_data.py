@@ -82,9 +82,10 @@ def validate(stanzas: list[dict], sections: list[str]) -> None:
         for field in ("Package", "Version", "Architecture", "Filename", "Size"):
             if not s.get(field):
                 errors.append(f"{pid or '(无 ID)'}: 缺少必需字段 {field}")
-        if pid in seen:
-            errors.append(f"{pid}: Package ID 重复")
-        seen.add(pid)
+        key = (pid, s.get("Architecture", ""))
+        if key in seen:
+            errors.append(f"{pid} [{s.get('Architecture')}]: 同一架构下 Package ID 重复")
+        seen.add(key)
 
         fn = s.get("Filename", "").lstrip("./")
         deb = ROOT / fn
@@ -131,7 +132,7 @@ def build() -> dict:
         sec = s.get("Section") or "未分类"
         packages.append({
             "package": s["Package"],
-            "slug": slug(s["Package"]),
+            "slug": slug(s["Package"]),  # 多架构时在下方统一消歧
             "name": s.get("Name") or s["Package"],
             "version": s.get("Version", ""),
             "architecture": s.get("Architecture", ""),
@@ -150,6 +151,13 @@ def build() -> dict:
             "homepage": s.get("Homepage", ""),
             "changelog": f"depictions/changelogs/{s['Package']}.md",
         })
+
+    # 同名多架构（同一插件的 RH/RL 两个版本）→ 详情页路径需要区分
+    from collections import Counter
+    dup = {k for k, v in Counter(p["package"] for p in packages).items() if v > 1}
+    for pkg in packages:
+        if pkg["package"] in dup and not pkg["architecture"].endswith("64e"):
+            pkg["slug"] = f'{pkg["package"]}-{pkg["architecture"].replace("iphoneos-", "")}'
 
     counts = {sec: sum(1 for p in packages if p["section"] == sec) for sec in sections}
     return {

@@ -90,9 +90,12 @@ def install_layout(deb: Path) -> str:
 
 def classify(deb: Path, c: dict) -> str:
     pid = c.get("Package", "")
-    if pid in OVERRIDE:
-        want = OVERRIDE[pid]
-        return want if want in SECTIONS else DEFAULT_SECTION
+    arch = c.get("Architecture", "")
+    # 先按「包名|架构」精确匹配（同一插件的 RH/RL 两个版本要分到不同组），再退回按包名
+    for key in (f"{pid}|{arch}", pid):
+        if key in OVERRIDE:
+            want = OVERRIDE[key]
+            return want if want in SECTIONS else DEFAULT_SECTION
     # 架构即环境：声明 arm64e 的包归 RootHide（用户约定）
     if c.get("Architecture") == "iphoneos-arm64e":
         return sec_of("RootHide")
