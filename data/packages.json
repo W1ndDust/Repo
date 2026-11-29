@@ -987,7 +987,7 @@
     {
       "package": "com.wcplugins.tweak.roothide",
       "slug": "com.wcplugins.tweak.roothide",
-      "name": "WCPlugins（隐根）",
+      "name": "WCPlugins",
       "version": "2.1",
       "architecture": "iphoneos-arm64e",
       "section": "RootHide Packages",
@@ -1001,9 +1001,9 @@
         "firmware (>= 11.0)"
       ],
       "filename": "debs/com.wcplugins.tweak.roothide_2.1_iphoneos-arm64e.deb",
-      "size": 113108,
+      "size": 113096,
       "size_label": "110 KB",
-      "sha256": "53a4c31721b536cc3b2652305db2e4ac2ba60fa66f938499d689d89f5d4b69d6",
+      "sha256": "cb6163de915679cbe6126a499a0bbe22c28343efc0282c508bd5e09d7bd69ce7",
       "homepage": "",
       "changelog": "depictions/changelogs/com.wcplugins.tweak.roothide.md"
     },

@@ -184,7 +184,7 @@ SileoDepiction: https://w1nddust.github.io/Repo/depictions/iya.banana.vehiclemot
 Description: Reverse-derived Vehicle Motion Cues for iOS 17.
 
 Package: com.wcplugins.tweak.roothide
-Name: WCPlugins（隐根）
+Name: WCPlugins
 Version: 2.1
 Architecture: iphoneos-arm64e
 Section: RootHide Packages
@@ -192,10 +192,10 @@ Maintainer: WCPlugins
 Author: WCPlugins
 Depends: firmware (>= 11.0)
 Filename: ./debs/com.wcplugins.tweak.roothide_2.1_iphoneos-arm64e.deb
-Size: 113108
-MD5sum: e4190d88657e256cc16f9b265dc1731c
-SHA1: 5eb161d4766b38209ee252e66e411aa3d19b8ab2
-SHA256: 53a4c31721b536cc3b2652305db2e4ac2ba60fa66f938499d689d89f5d4b69d6
+Size: 113096
+MD5sum: ed27459771394554221ef60d56f9cc77
+SHA1: 7d27be63e09492fa94b24ae261463f6821f7c206
+SHA256: cb6163de915679cbe6126a499a0bbe22c28343efc0282c508bd5e09d7bd69ce7
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.wcplugins.tweak.roothide.json
 Description: 微信插件管理：外观自定义、拖动排序、显隐与重命名。
 
