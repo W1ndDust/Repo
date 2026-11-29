@@ -620,6 +620,7 @@ Installed-Size: 324
 MD5sum: c5ec60bbf9600f5a8e8475cd65975a9f
 SHA1: 063b5bb45f3833155f84e306fcf665f37e09422f
 SHA256: 65151df9cb1d3cc6064578211e82af0d801b9f70b21fdfbb4d811db196c89791
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.happy.airplaysleep.json
 Description: 定时器
 
 Package: com.hx.wn
@@ -636,6 +637,7 @@ Installed-Size: 168
 MD5sum: 94e80f1f6936dfb84a87fe2427205eeb
 SHA1: 24ce700b2fa9ebea71d340c21770cf2017b02e43
 SHA256: 65d95cb313ddd416b167b5eff908d3fa05f17a16cad38c0eb4e848d6e6b0fb93
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.hx.wn.json
 Description: 去除系统自带软件的横线 电话、文件、相册精简了页面。把全局分享、弹窗横线去除，如果有更好的想法，qq172942805
 
 Package: com.c18.nativecontextmenu.p15
@@ -653,6 +655,7 @@ Installed-Size: 196
 MD5sum: e5c86b19010208516db162202053efae
 SHA1: 52d9d82e621cb912b4be9c88280088fe8e3b49f1
 SHA256: 5739e2d26753950cd3986ed35ff0c348f3635e71e65962fb3289836dc39bf94d
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.c18.nativecontextmenu.p15.json
 Description: 为ControlCenter18适配快速切换蜂窝数据号码
 
 Package: com.local.cleandrawer
@@ -669,6 +672,7 @@ Installed-Size: 936
 MD5sum: 95aa22b4e70572de158a08a8186859db
 SHA1: 73d975f1920f6a10dfb368f5e900d5710832c8c5
 SHA256: b9ce5913aa886935256904cbb1cdd9e08fe3dfec66fa96bc12d762ac058c3d85
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.local.cleandrawer.json
 Description: 丝滑的APP启动器
 
 Package: com.cliptools.tewak
@@ -685,6 +689,7 @@ Installed-Size: 920
 MD5sum: a042985f1597f296c219a34a7ec8664b
 SHA1: 11ebd3329da7bc2036ee929e6dc2b91fa95b478a
 SHA256: 5bb784b049403302199112f99ef485bc0249b695c6e7adcefe0c44bfc2a0f680
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.cliptools.tewak.json
 Description: 极简剪切板。
 
 Package: com.dynamicx.tweak
@@ -701,6 +706,7 @@ Installed-Size: 2308
 MD5sum: 2155a261c99bdbaa8d9e5436bdffd0e6
 SHA1: 7bbe66de1db8ed35c9cd372552b9e4d73748b87d
 SHA256: bb3ae35dc72f9f75e893d5635442645ccf8d06dabf7ee6f252697bc06732c6a4
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.dynamicx.tweak.json
 Description: 万物皆上岛
 
 Package: com.bsnh.flashlightislandtap
@@ -717,6 +723,7 @@ Installed-Size: 196
 MD5sum: 769d08d460c0c774a28e12bf2239d4d3
 SHA1: cdad081e14c41cbf3b3fbfaebafd78a2438d2c72
 SHA256: 97667f53c73aec8c0df2111e473d63a3157f470cf3fb69be31063a1117a6e87e
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.bsnh.flashlightislandtap.json
 Description: 单击灵动岛手电筒图标直接关闭手电筒，无需二次点击
 
 Package: com.hx.120
@@ -733,6 +740,7 @@ Installed-Size: 72
 MD5sum: f8cdf665bf45e46a18f377da3d456b1c
 SHA1: 4d49b0a1f54f82b6f81809fdaf5bdabe584970ce
 SHA256: 9cc469193bf5e8f5b73fbf21ce4f0c2d2036dbccc6e7040f9dd56f1f79c797fb
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.hx.120.json
 Description: 满血120赫兹、qq172942805
 
 Package: com.ban.mydock
@@ -749,6 +757,7 @@ Installed-Size: 168
 MD5sum: a7d93ea456790c19a4d6b8a32837e631
 SHA1: f0f238e49898c3e8ffa14cfdc178c7e646ab0639
 SHA256: 312951c0dbd07a8871402c3ee50fd89e832b3f982f3d71eb1e958cfb707461de
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.ban.mydock.json
 Description: 键盘增强 自用
 
 Package: com.noads.tweka
@@ -765,6 +774,7 @@ Installed-Size: 16528
 MD5sum: 1ee3013d59159139093ffba86ead9673
 SHA1: 2838cb63a57bade176b2f40a47b11cc3006dd896
 SHA256: 451d249fc75a03a79f22bf5ef31712f849a1077c566ecd70a030034b1d909304
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.noads.tweka.json
 Description: 去除广告。
 
 Package: com.notiflyx.tweak
@@ -781,6 +791,7 @@ Installed-Size: 448
 MD5sum: 08fe6532a6354966c6baec81cf33f763
 SHA1: 038c849d603543816bb216125b66cb2e71fefc26
 SHA256: 68ce527d0dd8d3138ee6c9ab6e6bd7082f219dbfde616fc7d69cdafe335431d7
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.notiflyx.tweak.json
 Description: 横屏弹幕通知
 
 Package: com.notifydynamicx.tweak
@@ -798,6 +809,7 @@ Installed-Size: 780
 MD5sum: d25fc0dc03e53fca948c3159738de000
 SHA1: 639779e1839a2fce4bd74f3efcefbebf8a7fcf99
 SHA256: 91aece86aede1ab7ed9a890351f2ee2173b6eb3850058f5c83905b25e4d75ccc
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.notifydynamicx.tweak.json
 Description: 通知上岛
 
 Package: com.quickvox.tweak
@@ -814,6 +826,7 @@ Installed-Size: 676
 MD5sum: e9e055baa7843909ea10e7048bc3bf39
 SHA1: f21c98d9bca868e2b914815b642c4a725d97510f
 SHA256: 4c5d2681e4b7c10a1c8912628503a4b4d30034070fec795a633ac4c86f9e8c63
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.quickvox.tweak.json
 Description: 录个音吧
 
 Package: com.hx.shihua
@@ -830,6 +843,7 @@ Installed-Size: 168
 MD5sum: 057eeb3a939f2126786c40f53546552b
 SHA1: 472c90810d52773f485b2e107a001188f281630f
 SHA256: dbd3eaaedd94bf2946210205e8c444819983763ecf38dc91a0082a0b09455ca2
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.hx.shihua.json
 Description: 光标丝滑。qq172942805
 
 Package: com.bsnh.touch3ddeblur
@@ -846,6 +860,7 @@ Installed-Size: 196
 MD5sum: 9a0d3cb8d00b8650d34aa588e731d4d1
 SHA1: 3c3c32e7654d502f8993e1624b29f8e7f6ae39f3
 SHA256: 3ac189df96694247148f26826c3d1af5e7903c97c997225ac010adaaa57b3184
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.bsnh.touch3ddeblur.json
 Description: 3D Touch 长按图标弹出菜单时去除背景毛玻璃模糊，仅保留轻微灰色变暗，关闭时平滑渐隐
 
 Package: com.banshengnianhua.tracex
@@ -862,6 +877,7 @@ Installed-Size: 584
 MD5sum: 625ccdb2455cf2915ab9919bb32641aa
 SHA1: 2b50dcb8717d699cf5d1871056200460f3cdf6a7
 SHA256: 324f354d1dd920b1963992ec66531019e6482820eb6da8918da0312c2ea9f6cf
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.banshengnianhua.tracex.json
 Description: 可选择目标 App 的原生交互与函数入口追踪工具。记录触摸/View 层级、UIControl 与手势 target/action、页面跳转、NSURLSession/WKWebView 请求和外部 URL。只有明确开启的普通用户 App 才加载重型追踪核心；系统/越狱 App 不加载 TraceXCore。每次目标 App 新进程启动都会重置 Documents/TraceX.log。
 
 Package: com.local.ios27statusbar
@@ -878,6 +894,7 @@ Installed-Size: 260
 MD5sum: ea096344b576a4d069cd5abaabe76ff6
 SHA1: c4d231ebdafe2269aaedd90c25e4536d7616fa05
 SHA256: 644174d1365a857c53975bfc0f940d4e47dcc058f2f3b7edc5ce046231ec6b8c
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.local.ios27statusbar.json
 Description: 模仿27系统状态栏 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
 
 Package: com.example.cccalculator
@@ -894,6 +911,7 @@ Installed-Size: 208
 MD5sum: 8745337dae9307020cf005f76d86eea4
 SHA1: 7e78c9f7623da8981bc8060478d371b33527308c
 SHA256: 3425d66684d8f13bcb174ab8b30df43c333920de2968fd30683231a5f877caa4
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.example.cccalculator.json
 Description: 控制中心原生系统底部弹窗计算器，支持点外部关闭。
 
 Package: com.bansheng.norecordisland
@@ -910,4 +928,5 @@ Installed-Size: 196
 MD5sum: af3c590fc68df4079e4f0e769aeb8e59
 SHA1: eaff2eaec32ff308824d860060eb670760df80ad
 SHA256: d9b994026b1f747544c66a452cf64bd27b218754b212c2a7f74170d8c4d20e77
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.bansheng.norecordisland.json
 Description: 禁止录屏上岛
