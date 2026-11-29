@@ -442,23 +442,6 @@ Description: oldabi stub for arm64 devices
  .
  This package does nothing, it just provides a stub for oldabi on arm64 to be able to install tweaks with broken dependencies.
 
-Package: com.yourcompany.paidtest
-Name: paidtest
-Version: 0.0.1-2+debug
-Architecture: iphoneos-arm64e
-Section: System
-Maintainer: admin
-Author: admin
-Tag: cydia::commercial
-Filename: ./debs/com.yourcompany.paidtest_0.0.1-2+debug_iphoneos-arm64e.deb
-Size: 4090
-Installed-Size: 196
-MD5sum: 49bb49ace19739c2f587c25415a56fa9
-SHA1: 526fc155f564bba96df09d78daa91718fc9f89dd
-SHA256: 58be5b680a5d5ca0491b9ac04740f5b15f77e4d45f6c5341c322500aa1de7dbe
-SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.yourcompany.paidtest.json
-Description: An awesome tool of some sort!!
-
 Package: rootless-compat
 Name: rootless-compat
 Version: 2.0.1

@@ -12,11 +12,11 @@
     "labels": {}
   },
   "stats": {
-    "total": 31,
+    "total": 30,
     "by_section": {
       "RootLess Packages": 1,
       "RootHide Packages": 10,
-      "System": 16,
+      "System": 15,
       "TrollStore": 4
     }
   },
@@ -683,27 +683,6 @@
       "sha256": "4ae0b70990695194f2625fcb8cb4d03e5b2824f36b47422d9d0195de62a2a0ae",
       "homepage": "",
       "changelog": "depictions/changelogs/oldabi-stub.md"
-    },
-    {
-      "package": "com.yourcompany.paidtest",
-      "slug": "com.yourcompany.paidtest",
-      "name": "paidtest",
-      "version": "0.0.1-2+debug",
-      "architecture": "iphoneos-arm64e",
-      "section": "System",
-      "env": "System",
-      "section_label": "System",
-      "summary": "An awesome tool of some sort!!",
-      "description": "",
-      "maintainer": "admin",
-      "author": "admin",
-      "depends": [],
-      "filename": "debs/com.yourcompany.paidtest_0.0.1-2+debug_iphoneos-arm64e.deb",
-      "size": 4090,
-      "size_label": "4 KB",
-      "sha256": "58be5b680a5d5ca0491b9ac04740f5b15f77e4d45f6c5341c322500aa1de7dbe",
-      "homepage": "",
-      "changelog": "depictions/changelogs/com.yourcompany.paidtest.md"
     },
     {
       "package": "rootless-compat",
