@@ -36,6 +36,7 @@ def sec_of(kind: str) -> str:
             return name
     return DEFAULT_SECTION
 
+OMIT_SECTION = set(CFG.get("omit_section") or [])
 OVERRIDE_FILE = ROOT / "scripts" / "sections.json"
 OVERRIDE = {}
 if OVERRIDE_FILE.exists():
@@ -169,6 +170,8 @@ def main():
         lines = []
         for f in FIELDS:
             if not c.get(f):
+                continue
+            if f == "Section" and c.get("Section") in OMIT_SECTION:
                 continue
             lines.append(f"{f}: {c[f]}")
         lines.append(f"Filename: {rel}")

@@ -19,5 +19,8 @@
     "TrollStore",
     "半生华年 [一切从简]"
   ],
-  "default_section": "RootLess Packages"
+  "default_section": "RootLess Packages",
+  "omit_section": [
+    "RootHide"
+  ]
 }
