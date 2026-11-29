@@ -29,6 +29,7 @@ Size: 3525904
 MD5sum: 171aed9f7f2c0c2bd0e2e3b0367ad506
 SHA1: 08e372ea93223295f77bf04610be844ef139dfed
 SHA256: f19801ac30228147afa5ec0cb71eb24a8f8e3fe0578f68039e7b111c46aed484
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/org.coolstar.sileo.json
 Description: A modern APT package manager frontend
 
 Package: com.opa334.altlist
