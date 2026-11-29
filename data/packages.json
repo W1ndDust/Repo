@@ -13,9 +13,9 @@
     "labels": {}
   },
   "stats": {
-    "total": 51,
+    "total": 52,
     "by_section": {
-      "Application": 1,
+      "Application": 2,
       "System": 16,
       "TrollStore": 4,
       "半生华年 [一切从简]": 19,
@@ -812,6 +812,34 @@
       "sha256": "40e57a5a248d46ae3aebd4c8d48e8bac96475ae2c2e0ea161723aeb31fef56f9",
       "homepage": "",
       "changelog": "depictions/changelogs/cn.llld.settingsudid.md"
+    },
+    {
+      "package": "org.coolstar.sileo",
+      "slug": "org.coolstar.sileo",
+      "name": "Sileo",
+      "version": "2.5.1-18",
+      "architecture": "iphoneos-arm64e",
+      "section": "Application",
+      "env": "Application",
+      "section_label": "Application",
+      "summary": "A modern APT package manager frontend",
+      "description": "",
+      "maintainer": "wwg151 <wwg151@users.noreply.github.com>",
+      "author": "wwg151 <wwg151@users.noreply.github.com>",
+      "depends": [
+        "firmware (>= 11.0)",
+        "firmware(>=12.2) | org.swift.libswift (>=5.0)",
+        "coreutils (>= 8.30-1)",
+        "dpkg (>= 1.19.4-1)",
+        "apt (>= 1.8.2)",
+        "libzstd1"
+      ],
+      "filename": "debs/org.coolstar.sileo_2.5.1-18_iphoneos-arm64e.deb",
+      "size": 3525904,
+      "size_label": "3.4 MB",
+      "sha256": "f19801ac30228147afa5ec0cb71eb24a8f8e3fe0578f68039e7b111c46aed484",
+      "homepage": "",
+      "changelog": "depictions/changelogs/org.coolstar.sileo.md"
     },
     {
       "package": "com.hx.shihua",
