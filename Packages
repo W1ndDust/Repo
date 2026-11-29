@@ -1,19 +1,3 @@
-Package: com.wcplugins.tweak
-Name: WCPlugins
-Version: 2.1
-Architecture: iphoneos-arm64
-Section: RootLess Packages
-Maintainer: WCPlugins
-Author: WCPlugins
-Depends: firmware (>= 11.0)
-Filename: ./debs/com.wcplugins.tweak_2.1_iphoneos-arm64.deb
-Size: 113120
-MD5sum: 9ec9e96c8425f607a9aafa253bcc4d4b
-SHA1: 9159ea6e90cf000944a9f02ec43692bdc5617fc7
-SHA256: 2e2dc7842a20b27e05517e9aead7dd7a606660c08faf3a6df20732d9deb666df
-SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.wcplugins.tweak.json
-Description: 微信插件管理：外观自定义、拖动排序、显隐与重命名。
-
 Package: com.mlgm.airdropx
 Name: AirDropX
 Version: 1.0.2

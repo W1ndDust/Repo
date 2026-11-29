@@ -4,7 +4,6 @@
     "description": "DustDrift 个人插件源 · Sileo / Zebra / Irisin",
     "url": "https://w1nddust.github.io/Repo/",
     "sections": [
-      "RootLess Packages",
       "RootHide",
       "Application",
       "System",
@@ -14,9 +13,8 @@
     "labels": {}
   },
   "stats": {
-    "total": 52,
+    "total": 51,
     "by_section": {
-      "RootLess Packages": 1,
       "RootHide": 0,
       "Application": 1,
       "System": 16,
@@ -960,29 +958,6 @@
       "sha256": "e4bf2b6d34738af08597d582066308030f5f8eb52f5c8cddc0107ec2e8004ded",
       "homepage": "",
       "changelog": "depictions/changelogs/iya.banana.vehiclemotioncues.md"
-    },
-    {
-      "package": "com.wcplugins.tweak",
-      "slug": "com.wcplugins.tweak",
-      "name": "WCPlugins",
-      "version": "2.1",
-      "architecture": "iphoneos-arm64",
-      "section": "RootLess Packages",
-      "env": "Rootless",
-      "section_label": "RootLess Packages",
-      "summary": "微信插件管理：外观自定义、拖动排序、显隐与重命名。",
-      "description": "",
-      "maintainer": "WCPlugins",
-      "author": "WCPlugins",
-      "depends": [
-        "firmware (>= 11.0)"
-      ],
-      "filename": "debs/com.wcplugins.tweak_2.1_iphoneos-arm64.deb",
-      "size": 113120,
-      "size_label": "110 KB",
-      "sha256": "2e2dc7842a20b27e05517e9aead7dd7a606660c08faf3a6df20732d9deb666df",
-      "homepage": "",
-      "changelog": "depictions/changelogs/com.wcplugins.tweak.md"
     },
     {
       "package": "com.wcplugins.tweak.roothide",

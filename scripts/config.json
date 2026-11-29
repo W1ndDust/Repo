@@ -12,14 +12,13 @@
   "base_url": "https://w1nddust.github.io/Repo/",
   "icon": "CydiaIcon.png",
   "sections": [
-    "RootLess Packages",
     "RootHide",
     "Application",
     "System",
     "TrollStore",
     "半生华年 [一切从简]"
   ],
-  "default_section": "RootLess Packages",
+  "default_section": "System",
   "omit_section": [
     "RootHide"
   ]
