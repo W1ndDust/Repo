@@ -55,6 +55,23 @@ Description: 降级应用
  - 新增可选新文件管理器Fila用来面板跳转
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 
+Package: com.mlgm.filzapatch
+Name: Filza Patch
+Version: 1.1.5
+Architecture: iphoneos-arm64e
+Section: RootHide Packages
+Maintainer: mlgm
+Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (>> 5.0.1-5)
+Conflicts: roothide.patches.filza
+Filename: ./debs/shared-C991F9B8_com.mlgm.filzapatch_1.1.5_iphoneos-arm64e.deb
+Size: 10886
+Installed-Size: 143
+MD5sum: 00b0280175955d4cd6b4c47f8e925675
+SHA1: 40e99e09da29464872f31e32932a5a6bf98beb7b
+SHA256: 14b7a854bb38d812e71ef80c0471ce4ef54be2519f70313dfed0697d1c01f7b6
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.mlgm.filzapatch.json
+Description: 为 RootHide 版 Filza 增加常用随机路径收藏，将原生 Applications 和 Documents 指向越狱根，并注册 filza:// 跳转。
+
 Package: com.82flex.noredirect
 Name: No Redirect
 Version: 2.1
@@ -71,23 +88,6 @@ SHA1: ca19e09912818532eb6952e523c845cd09839784
 SHA256: 08269c1072dc96463903b387657f6fd28c4700f236c04b51e3f6f88d6ae42af4
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.82flex.noredirect.json
 Description: Stop specified apps from redirecting to App Store, Safari or other apps.
-
-Package: apt.tinyapps.Renet
-Name: Renet - Network Fix
-Version: 1.2.1
-Architecture: iphoneos-arm64e
-Section: RootHide Packages
-Priority: optional
-Maintainer: Tinyapps.cn
-Author: Tinyapps.cn
-Depends: firmware (>= 15.0)
-Filename: ./debs/apt.tinyapps.renet_1.2.1_iphoneos-arm64e.deb
-Size: 245344
-MD5sum: 893816434b977b856f806b0825580ca9
-SHA1: 31c3728e152dc2e8964f416015cbd03b6f049343
-SHA256: 88a5e2e2f45fbff384a826ab91da3f8478f4bd960afaff644095b7a1cd731519
-SileoDepiction: https://w1nddust.github.io/Repo/depictions/apt.tinyapps.Renet.json
-Description: Fix Network Issue for CN Device
 
 Package: com.nicksworks.roadrunnerreborn
 Name: RoadRunner Reborn
@@ -315,6 +315,23 @@ SHA1: e691ab207e6a9af4a432af3e53432d83e94d72a7
 SHA256: 3c9cbbd49afea965457d8be48245df1c798270042482b6281476e0534163a4eb
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/preferenceloader.json
 Description: load preferences in style
+
+Package: apt.tinyapps.Renet
+Name: Renet - Network Fix
+Version: 1.2.1
+Architecture: iphoneos-arm64e
+Section: System
+Priority: optional
+Maintainer: Tinyapps.cn
+Author: Tinyapps.cn
+Depends: firmware (>= 15.0)
+Filename: ./debs/apt.tinyapps.renet_1.2.1_iphoneos-arm64e.deb
+Size: 245344
+MD5sum: 893816434b977b856f806b0825580ca9
+SHA1: 31c3728e152dc2e8964f416015cbd03b6f049343
+SHA256: 88a5e2e2f45fbff384a826ab91da3f8478f4bd960afaff644095b7a1cd731519
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/apt.tinyapps.Renet.json
+Description: Fix Network Issue for CN Device
 
 Package: cn.zqbb.inject.manager
 Name: RootHide Inject Manager

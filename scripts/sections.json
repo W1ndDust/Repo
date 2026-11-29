@@ -17,8 +17,8 @@
   "dev.theos.orion14": "System",
   "com.roothide.patchloader": "System",
   "preferenceloader": "System",
-  "apt.tinyapps.renet": "System",
   "com.roothide.manager": "System",
   "com.nightwind.rootless-patcher": "System",
-  "cn.zqbb.inject.manager": "System"
+  "cn.zqbb.inject.manager": "System",
+  "apt.tinyapps.Renet": "System"
 }

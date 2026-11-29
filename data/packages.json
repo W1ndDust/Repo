@@ -12,11 +12,11 @@
     "labels": {}
   },
   "stats": {
-    "total": 30,
+    "total": 31,
     "by_section": {
       "RootLess Packages": 1,
       "RootHide Packages": 10,
-      "System": 15,
+      "System": 16,
       "TrollStore": 4
     }
   },
@@ -164,6 +164,32 @@
       "sha256": "c3d07cadb6e2e18169b491a204343ae5410ca3979e92583b671ee2f0ec07cd79",
       "homepage": "",
       "changelog": "depictions/changelogs/ellekit.md"
+    },
+    {
+      "package": "com.mlgm.filzapatch",
+      "slug": "com.mlgm.filzapatch",
+      "name": "Filza Patch",
+      "version": "1.1.5",
+      "architecture": "iphoneos-arm64e",
+      "section": "RootHide Packages",
+      "env": "RootHide Packages",
+      "section_label": "RootHide Packages",
+      "summary": "为 RootHide 版 Filza 增加常用随机路径收藏，将原生 Applications 和 Documents 指向越狱根，并注册 filza:// 跳转。",
+      "description": "",
+      "maintainer": "mlgm",
+      "author": "",
+      "depends": [
+        "firmware (>= 15.0)",
+        "mobilesubstrate",
+        "uikittools",
+        "com.tigisoftware.filza64bit (>> 5.0.1-5)"
+      ],
+      "filename": "debs/shared-C991F9B8_com.mlgm.filzapatch_1.1.5_iphoneos-arm64e.deb",
+      "size": 10886,
+      "size_label": "11 KB",
+      "sha256": "14b7a854bb38d812e71ef80c0471ce4ef54be2519f70313dfed0697d1c01f7b6",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.mlgm.filzapatch.md"
     },
     {
       "package": "cn.zqbb.jailfools",
@@ -315,9 +341,9 @@
       "name": "Renet - Network Fix",
       "version": "1.2.1",
       "architecture": "iphoneos-arm64e",
-      "section": "RootHide Packages",
-      "env": "RootHide Packages",
-      "section_label": "RootHide Packages",
+      "section": "System",
+      "env": "System",
+      "section_label": "System",
       "summary": "Fix Network Issue for CN Device",
       "description": "",
       "maintainer": "Tinyapps.cn",
