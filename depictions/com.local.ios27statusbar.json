@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "模仿27系统状态栏 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供",
+          "markdown": "模仿27系统状态栏（兼容 Single VPN Wi-Fi 变色） 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供",
           "useSpacing": true
         }
       ]

@@ -882,20 +882,20 @@ Description: 可选择目标 App 的原生交互与函数入口追踪工具。�
 
 Package: com.local.ios27statusbar
 Name: iOS27状态栏
-Version: 1.3
+Version: 1.3.1
 Architecture: iphoneos-arm64e
 Section: 半生华年 [一切从简]
 Maintainer: 半生年华&yaowell&Benja Guo
 Author: 半生年华&yaowell&Benja Guo
 Depends: mobilesubstrate
-Filename: ./debs/com.local.ios27statusbar_1.3_iphoneos-arm64e.deb
-Size: 18194
+Filename: ./debs/com.local.ios27statusbar_1.3.1_iphoneos-arm64e.deb
+Size: 18980
 Installed-Size: 260
-MD5sum: ea096344b576a4d069cd5abaabe76ff6
-SHA1: c4d231ebdafe2269aaedd90c25e4536d7616fa05
-SHA256: 644174d1365a857c53975bfc0f940d4e47dcc058f2f3b7edc5ce046231ec6b8c
+MD5sum: 930e9f5676336d4d07b3d0099566e60b
+SHA1: db70a0428ccb72461853b98a53ef0df745bc63ed
+SHA256: 5a49b2e86add932573710da7dbd4a6c7742066cd0c2be1dead97515a752f73c3
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.local.ios27statusbar.json
-Description: 模仿27系统状态栏 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
+Description: 模仿27系统状态栏（兼容 Single VPN Wi-Fi 变色） 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供
 
 Package: com.example.cccalculator
 Name: 控制中心计算器
