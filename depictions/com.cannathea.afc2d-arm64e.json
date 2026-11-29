@@ -1,0 +1,27 @@
+{
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Allow full file-system access over USB for all arm64 devices, especially useful for those on RootHide. by Shadow-",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "tabname": "更新日志",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "暂无更新日志。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

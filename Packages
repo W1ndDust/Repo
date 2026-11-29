@@ -72,6 +72,22 @@ SHA256: 08269c1072dc96463903b387657f6fd28c4700f236c04b51e3f6f88d6ae42af4
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.82flex.noredirect.json
 Description: Stop specified apps from redirecting to App Store, Safari or other apps.
 
+Package: apt.tinyapps.Renet
+Name: Renet - Network Fix
+Version: 1.2.1
+Architecture: iphoneos-arm64e
+Section: RootHide Packages
+Priority: optional
+Maintainer: Tinyapps.cn
+Author: Tinyapps.cn
+Depends: firmware (>= 15.0)
+Filename: ./debs/apt.tinyapps.renet_1.2.1_iphoneos-arm64e.deb
+Size: 245344
+MD5sum: 893816434b977b856f806b0825580ca9
+SHA1: 31c3728e152dc2e8964f416015cbd03b6f049343
+SHA256: 88a5e2e2f45fbff384a826ab91da3f8478f4bd960afaff644095b7a1cd731519
+Description: Fix Network Issue for CN Device
+
 Package: com.nicksworks.roadrunnerreborn
 Name: RoadRunner Reborn
 Version: 1.2.1
@@ -186,6 +202,45 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
  安装或使用后出现问题（安全模式、应用闪退、设置无法进入等）请自行卸载，使用风险自负。
  仅供自用，不推荐安装。
 
+Package: com.opa334.altlist
+Name: AltList
+Version: 1.0.11
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: opa334
+Author: opa334
+Depends: firmware (>=7.0)
+Tag: role::developer
+Filename: ./debs/com.opa334.altlist_1.0.11_iphoneos-arm64e.deb
+Size: 27902
+Installed-Size: 340
+MD5sum: f1cfdb97679bc2b30b2918220ee9351f
+SHA1: 9eef53971a1a30e13cfc2adf3a18b655dd2d9eb2
+SHA256: 7d145977d3fbcd5030564dc429e18f7456c29f92020c36f32e61d4a82418f737
+Description: A modern AppList alternative
+
+Package: com.cannathea.afc2d-arm64e
+Name: Apple File Conduit "2" (RootHide)
+Version: 1.1.7-21
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: Cannathea <csupport@cannathea.com>
+Author: saurik, Cannathea, i_82, Shadow-
+Depends: cy+cpu.arm64, mobilesubstrate, firmware (>= 11.0), ldid | firmware (>= 15.0)
+Pre-Depends: dpkg (>= 1.14.25-8)
+Conflicts: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Replaces: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Provides: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Homepage: https://cannathea.com/
+Tag: purpose::daemon, role::enduser
+Filename: ./debs/com.cannathea.afc2d-arm64e_1.1.7-21_iphoneos-arm64e.deb
+Size: 12778
+Installed-Size: 212
+MD5sum: 4e462efe49097a6fe5f7a0699cc201d4
+SHA1: f16bbbc395ff09169d946b832152822f31967f24
+SHA256: a7ff4383a5cd8356144fbb136b5ca41006de34a90e59abad85621b592fd6cf32
+Description: Allow full file-system access over USB for all arm64 devices, especially useful for those on RootHide. by Shadow-
+
 Package: ellekit
 Name: ElleKit
 Version: 1.2-3+deadlockfix1
@@ -204,6 +259,119 @@ SHA1: 4155030004a52491507c4db45dc6034796bc5a04
 SHA256: c3d07cadb6e2e18169b491a204343ae5410ca3979e92583b671ee2f0ec07cd79
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/ellekit.json
 Description: ElleKit tweak injection libraries and loader
+
+Package: dev.theos.orion14
+Name: Orion (iOS 14-17)
+Version: 1.0.1-3+debug
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: Theos Team <theos@kabiroberai.com>
+Author: Theos Team <theos@kabiroberai.com>
+Depends: firmware (>= 14.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000)
+Provides: dev.theos.orion (= 1.0.1-3+debug)
+Tag: role::developer
+Filename: ./debs/dev.theos.orion14_1.0.1-3+debug_iphoneos-arm64e.deb
+Size: 181106
+Installed-Size: 1220
+MD5sum: 86b1f3a313d1d4f4bbf9aa50ce99c274
+SHA1: 0fb7e6b04357773e9c9250c7156a5fdc1b96f4fd
+SHA256: a2de49957df5c5211ffb7e522ee9e95c020c123979ff4faeb43c70e7c6607400
+Description: Runtime for tweaks built using Orion and Swift
+
+Package: com.roothide.patchloader
+Name: PatchLoader
+Version: 0.0.8
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: roothide
+Author: roothide
+Tag: role::developer
+Filename: ./debs/com.roothide.patchloader_0.0.8_iphoneos-arm64e.deb
+Size: 3930
+Installed-Size: 132
+MD5sum: 50811beb07159320a3606de37b4604dc
+SHA1: a5e692536cf006f32a80be98131c546047405643
+SHA256: ed3d0c2e72865e70166752d8508006a9a32b4d76407fb838a2c485d5e6613d3a
+Description: RootHide Dynamic Patches Loader
+
+Package: preferenceloader
+Name: PreferenceLoader
+Version: 2.2.8
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: ProcursusTeam <support@procurs.us>
+Author: Dhinak G <dhinak@dhinak.net>
+Depends: mobilesubstrate
+Filename: ./debs/preferenceloader_2.2.8_iphoneos-arm64e.deb
+Size: 15816
+Installed-Size: 340
+MD5sum: 621ec4c3191efae712a22fcd72233690
+SHA1: e691ab207e6a9af4a432af3e53432d83e94d72a7
+SHA256: 3c9cbbd49afea965457d8be48245df1c798270042482b6281476e0534163a4eb
+Description: load preferences in style
+
+Package: cn.zqbb.inject.manager
+Name: RootHide Inject Manager
+Version: 3.3.0-1
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: zqbb
+Author: zqbb, roothide
+Depends: firmware (>= 15.0)
+Filename: ./debs/cn.zqbb.inject.manager_3.3.0-1_iphoneos-arm64e.deb
+Size: 402136
+Installed-Size: 928
+MD5sum: 9861e3ff6b4ec469c7e442723a7b5fff
+SHA1: 197a00e3c47b333f7853d9d9c2c4fd329306ce5a
+SHA256: 3165a2e9dab634734a6f9c084665a18fc4866c9843065c40895a93a1a23548ec
+Description: Configuare RootHide's Features
+
+Package: com.roothide.manager
+Name: RootHide Manager
+Version: 1.4.1
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: roothide
+Author: roothide
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.roothide.manager_1.4.1_iphoneos-arm64e.deb
+Size: 761380
+Installed-Size: 1144
+MD5sum: fa1c8627198b9814b887fdb250ac873d
+SHA1: 65fa0038df7965e63737ed204ec263fdfd11523b
+SHA256: 0ece665e49d20b214944492c2711ca1c497017ef8c0477c58e1b99feb717615e
+Description: Configuare RootHide's Features
+
+Package: ios-debugserver
+Name: ios-debugserver
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: roothide
+Author: roothide
+Tag: role::hacker
+Filename: ./debs/ios-debugserver_0.0.1_iphoneos-arm64e.deb
+Size: 142388
+MD5sum: 0b4a8c8f420708d17b5882945e19e1cd
+SHA1: f475e9e089e53a3722ccda029f9149871f3dd4cc
+SHA256: 3865da33c4e40939bc521c3a21cce91da6a9d6016984b6063a130d91d977435a
+Description: An awesome tool of some sort!!
+
+Package: com.opa334.libsandy
+Name: libSandy
+Version: 1.1.6-4
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: opa334
+Author: opa334
+Tag: role::developer
+Filename: ./debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64e.deb
+Size: 19562
+Installed-Size: 468
+MD5sum: 288946aff58fc1d2a9ec4ab4da6b0d30
+SHA1: 30a1d53cf5f8095a5fa9eacf07707aaf1d213f63
+SHA256: 81a1eeb17480b6ee200f8f4bf815892e6f58cc55f5aea6d7abe899db11da4bb5
+Description: Securely extend the sandbox of system processes and user applications
 
 Package: org.coolstar.libhooker
 Name: libhooker (roothide port)
@@ -226,6 +394,58 @@ SHA256: 53a1192dc5bfd7baf235635847a65791e57e93d7f7d17fec2719dea93b9f44f3
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/org.coolstar.libhooker.json
 Description: libhooker engine, tweak loader and safe mode for iOS 16+ roothide
 
+Package: com.opa334.libundirect
+Name: libundirect
+Version: 1.1.6
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: opa334
+Author: opa334
+Tag: role::developer
+Filename: ./debs/com.opa334.libundirect_1.1.6_iphoneos-arm64e.deb
+Size: 6488
+Installed-Size: 168
+MD5sum: 42f1842748252a4a2af0404210cf97cc
+SHA1: bfa2a221754b8ac0c2fad47c838f0407a280543b
+SHA256: 721fe9211378550280a7ef421292c27cf88e56e8dc1c2c28178bb4d5cac97dc1
+Description: Patchfinder and rebinder for objc_direct methods
+
+Package: oldabi-stub
+Name: oldabi-stub
+Version: 0.3
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: alexia <me@alexia.lol>
+Author: alexia <me@alexia.lol>
+Conflicts: cy+cpu.arm64e
+Provides: oldabi (= 0.3)
+Tag: role::hacker
+Filename: ./debs/oldabi-stub_0.3_iphoneos-arm64e.deb
+Size: 852
+Installed-Size: 0
+MD5sum: 6afccebad4e207ec93c9cf34b42d4518
+SHA1: c7d1710e055889fb99cd46d69ee1ec241e9fad1a
+SHA256: 4ae0b70990695194f2625fcb8cb4d03e5b2824f36b47422d9d0195de62a2a0ae
+Description: oldabi stub for arm64 devices
+ .
+ This package does nothing, it just provides a stub for oldabi on arm64 to be able to install tweaks with broken dependencies.
+
+Package: com.yourcompany.paidtest
+Name: paidtest
+Version: 0.0.1-2+debug
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: admin
+Author: admin
+Tag: cydia::commercial
+Filename: ./debs/com.yourcompany.paidtest_0.0.1-2+debug_iphoneos-arm64e.deb
+Size: 4090
+Installed-Size: 196
+MD5sum: 49bb49ace19739c2f587c25415a56fa9
+SHA1: 526fc155f564bba96df09d78daa91718fc9f89dd
+SHA256: 58be5b680a5d5ca0491b9ac04740f5b15f77e4d45f6c5341c322500aa1de7dbe
+Description: An awesome tool of some sort!!
+
 Package: rootless-compat
 Name: rootless-compat
 Version: 2.0.1
@@ -242,6 +462,24 @@ SHA1: 2cc6f6374a2a6a83d457b8265bf67c0866b66b14
 SHA256: 9963258cbef9aa81bf15bf5257f3151f654e3d0bcda083e80a4821b08865f45f
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/rootless-compat.json
 Description: Compat Layer for Rootless Tweaks
+
+Package: com.nightwind.rootless-patcher
+Name: rootless-patcher
+Version: 0.0.1-38+debug
+Architecture: iphoneos-arm64e
+Section: System
+Maintainer: Nightwind
+Author: Nightwind and staturnz
+Depends: odcctools, ldid
+Tag: role::hacker
+Filename: ./debs/com.nightwind.rootless-patcher_0.0.1-38+debug_iphoneos-arm64e.deb
+Size: 34208
+Installed-Size: 168
+MD5sum: 4f9a83453faf0c24d0279de8e2654b93
+SHA1: 79c9c763c0a2d65aec6eab4262ad518cec624f2f
+SHA256: 2ba340a0659f8b1c15b8ec9a659a33b692e39b605cc50e7f0492a5d0ce4a7794
+Description: A CLI rootful to rootless patcher.
+ Utilizes a technique that does not require Xina-style symlinks.
 
 Package: ai.akemi.appsyncunified
 Name: AppSync Unified

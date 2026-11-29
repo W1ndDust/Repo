@@ -7,5 +7,19 @@
   "com.iosdump.tslite": "TrollStore",
   "ai.akemi.appsyncunified": "TrollStore",
   "jp.soh.reprovisions": "TrollStore",
-  "rootless-compat": "System"
+  "rootless-compat": "System",
+  "com.opa334.altlist": "System",
+  "com.cannathea.afc2d-arm64e": "System",
+  "ios-debugserver": "System",
+  "com.opa334.libsandy": "System",
+  "com.opa334.libundirect": "System",
+  "oldabi-stub": "System",
+  "dev.theos.orion14": "System",
+  "com.yourcompany.paidtest": "System",
+  "com.roothide.patchloader": "System",
+  "preferenceloader": "System",
+  "apt.tinyapps.renet": "System",
+  "com.roothide.manager": "System",
+  "com.nightwind.rootless-patcher": "System",
+  "cn.zqbb.inject.manager": "System"
 }
