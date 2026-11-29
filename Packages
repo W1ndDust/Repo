@@ -55,6 +55,23 @@ Description: 降级应用
  - 新增可选新文件管理器Fila用来面板跳转
  - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
 
+Package: com.mlgm.filzacrack
+Name: Filza Crack
+Version: 1.0
+Architecture: iphoneos-arm64e
+Section: RootHide Packages
+Maintainer: mlgm
+Author: mlgm
+Depends: firmware (>= 15.0), mobilesubstrate, com.tigisoftware.filza64bit (>= 5.0.0~), com.tigisoftware.filza64bit (<< 6~)
+Filename: ./debs/com.mlgm.filzacrack_1.0_iphoneos-arm64e.deb
+Size: 4736
+Installed-Size: 204
+MD5sum: c61dc03e2f6a49987868cb4eefc4a431
+SHA1: e2d28c8aaa500e0596d012507b88f9015db60272
+SHA256: 2ad508e4917be3387a0f3bba119c16d0ac4a1e299bf0b8b6d9b7d172d9df2962
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.mlgm.filzacrack.json
+Description: Filza 5.x 解锁完整版
+
 Package: com.mlgm.filzapatch
 Name: Filza Patch
 Version: 1.1.5

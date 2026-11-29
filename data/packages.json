@@ -12,10 +12,10 @@
     "labels": {}
   },
   "stats": {
-    "total": 31,
+    "total": 32,
     "by_section": {
       "RootLess Packages": 1,
-      "RootHide Packages": 10,
+      "RootHide Packages": 11,
       "System": 16,
       "TrollStore": 4
     }
@@ -164,6 +164,32 @@
       "sha256": "c3d07cadb6e2e18169b491a204343ae5410ca3979e92583b671ee2f0ec07cd79",
       "homepage": "",
       "changelog": "depictions/changelogs/ellekit.md"
+    },
+    {
+      "package": "com.mlgm.filzacrack",
+      "slug": "com.mlgm.filzacrack",
+      "name": "Filza Crack",
+      "version": "1.0",
+      "architecture": "iphoneos-arm64e",
+      "section": "RootHide Packages",
+      "env": "RootHide Packages",
+      "section_label": "RootHide Packages",
+      "summary": "Filza 5.x 解锁完整版",
+      "description": "",
+      "maintainer": "mlgm",
+      "author": "mlgm",
+      "depends": [
+        "firmware (>= 15.0)",
+        "mobilesubstrate",
+        "com.tigisoftware.filza64bit (>= 5.0.0~)",
+        "com.tigisoftware.filza64bit (<< 6~)"
+      ],
+      "filename": "debs/com.mlgm.filzacrack_1.0_iphoneos-arm64e.deb",
+      "size": 4736,
+      "size_label": "5 KB",
+      "sha256": "2ad508e4917be3387a0f3bba119c16d0ac4a1e299bf0b8b6d9b7d172d9df2962",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.mlgm.filzacrack.md"
     },
     {
       "package": "com.mlgm.filzapatch",
