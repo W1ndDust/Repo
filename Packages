@@ -235,6 +235,7 @@ Installed-Size: 32472
 MD5sum: b58a9c584b40fcec8c0c883b11b6a135
 SHA1: d4cf7c205d061bdd32560c1e78fba8fc99ade1cf
 SHA256: 63ec3ff8f23f30c8b8bd5af7628b78affc75b8f905872c096f6fb339aa7dce2f
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.tigisoftware.filza64bit.json
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 
 Package: com.opa334.altlist
