@@ -610,7 +610,7 @@ Package: com.happy.airplaysleep
 Name: AirPlay 定时器
 Version: 1.1
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -627,7 +627,7 @@ Package: com.hx.wn
 Name: AllInOneNoLines
 Version: 1.0.6
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate
@@ -644,7 +644,7 @@ Package: com.c18.nativecontextmenu.p15
 Name: C18traffic
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate
@@ -662,7 +662,7 @@ Package: com.local.cleandrawer
 Name: CleanDrawer
 Version: 1.2
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -679,7 +679,7 @@ Package: com.cliptools.tewak
 Name: ClipTools
 Version: 1.8
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -696,7 +696,7 @@ Package: com.dynamicx.tweak
 Name: DynamicX
 Version: 1.5.1
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate, preferenceloader
@@ -713,7 +713,7 @@ Package: com.bsnh.flashlightislandtap
 Name: FlashlightIslandTap
 Version: 1.0.0
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate
@@ -730,7 +730,7 @@ Package: com.hx.120
 Name: MotionX
 Version: 2.2
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate
@@ -747,7 +747,7 @@ Package: com.ban.mydock
 Name: MyDock
 Version: 1.1
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate
@@ -764,7 +764,7 @@ Package: com.noads.tweka
 Name: NoAdsX
 Version: 1.3.6
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate, preferenceloader
@@ -781,7 +781,7 @@ Package: com.notiflyx.tweak
 Name: NotiflyX
 Version: 1.1
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate, preferenceloader
@@ -798,7 +798,7 @@ Package: com.notifydynamicx.tweak
 Name: Notify DynamicX
 Version: 1.2
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate, preferenceloader
@@ -816,7 +816,7 @@ Package: com.quickvox.tweak
 Name: QuickVox
 Version: 1.1
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate, preferenceloader
@@ -833,7 +833,7 @@ Package: com.hx.shihua
 Name: SilkCursor
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate
@@ -850,7 +850,7 @@ Package: com.bsnh.touch3ddeblur
 Name: Touch3DDeblur
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate
@@ -867,7 +867,7 @@ Package: com.banshengnianhua.tracex
 Name: TraceX
 Version: 1.0.8
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate, preferenceloader
@@ -884,7 +884,7 @@ Package: com.local.ios27statusbar
 Name: iOS27状态栏
 Version: 1.3
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华&yaowell&Benja Guo
 Author: 半生年华&yaowell&Benja Guo
 Depends: mobilesubstrate
@@ -901,7 +901,7 @@ Package: com.example.cccalculator
 Name: 控制中心计算器
 Version: 1.0
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
@@ -918,7 +918,7 @@ Package: com.bansheng.norecordisland
 Name: 禁止录屏岛
 Version: 2.0.0
 Architecture: iphoneos-arm64e
-Section: 半生华年［一切从简］——RH
+Section: 半生华年 [一切从简]
 Maintainer: 半生年华
 Author: 半生年华
 Depends: mobilesubstrate
