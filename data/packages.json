@@ -8,18 +8,20 @@
       "RootHide Packages",
       "Application",
       "System",
-      "TrollStore"
+      "TrollStore",
+      "半生华年［一切从简］——RH"
     ],
     "labels": {}
   },
   "stats": {
-    "total": 33,
+    "total": 52,
     "by_section": {
       "RootLess Packages": 1,
       "RootHide Packages": 11,
       "Application": 1,
       "System": 16,
-      "TrollStore": 4
+      "TrollStore": 4,
+      "半生华年［一切从简］——RH": 19
     }
   },
   "packages": [
@@ -46,6 +48,53 @@
       "sha256": "48fa7dd163841b763c1101a023b1ce1d72cb960e35ad57f1170c6c8aed38524c",
       "homepage": "",
       "changelog": "depictions/changelogs/com.mlgm.airdropx.md"
+    },
+    {
+      "package": "com.happy.airplaysleep",
+      "slug": "com.happy.airplaysleep",
+      "name": "AirPlay 定时器",
+      "version": "1.1",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "定时器",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate",
+        "firmware (>= 15.0)"
+      ],
+      "filename": "debs/com.happy.airplaysleep_1.1_iphoneos-arm64e.deb",
+      "size": 36232,
+      "size_label": "35 KB",
+      "sha256": "65151df9cb1d3cc6064578211e82af0d801b9f70b21fdfbb4d811db196c89791",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.happy.airplaysleep.md"
+    },
+    {
+      "package": "com.hx.wn",
+      "slug": "com.hx.wn",
+      "name": "AllInOneNoLines",
+      "version": "1.0.6",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "去除系统自带软件的横线 电话、文件、相册精简了页面。把全局分享、弹窗横线去除，如果有更好的想法，qq172942805",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.hx.wn_1.0.6_iphoneos-arm64e.deb",
+      "size": 11428,
+      "size_label": "11 KB",
+      "sha256": "65d95cb313ddd416b167b5eff908d3fa05f17a16cad38c0eb4e848d6e6b0fb93",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.hx.wn.md"
     },
     {
       "package": "com.opa334.altlist",
@@ -147,6 +196,102 @@
       "changelog": "depictions/changelogs/com.cannathea.afc2d-arm64e.md"
     },
     {
+      "package": "com.c18.nativecontextmenu.p15",
+      "slug": "com.c18.nativecontextmenu.p15",
+      "name": "C18traffic",
+      "version": "1.0",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "为ControlCenter18适配快速切换蜂窝数据号码",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.c18.nativecontextmenu.p15_1.0_iphoneos-arm64e.deb",
+      "size": 13540,
+      "size_label": "13 KB",
+      "sha256": "5739e2d26753950cd3986ed35ff0c348f3635e71e65962fb3289836dc39bf94d",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.c18.nativecontextmenu.p15.md"
+    },
+    {
+      "package": "com.local.cleandrawer",
+      "slug": "com.local.cleandrawer",
+      "name": "CleanDrawer",
+      "version": "1.2",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "丝滑的APP启动器",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate",
+        "preferenceloader",
+        "firmware (>= 15.0)"
+      ],
+      "filename": "debs/com.local.cleandrawer_1.2_iphoneos-arm64e.deb",
+      "size": 133392,
+      "size_label": "130 KB",
+      "sha256": "b9ce5913aa886935256904cbb1cdd9e08fe3dfec66fa96bc12d762ac058c3d85",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.local.cleandrawer.md"
+    },
+    {
+      "package": "com.cliptools.tewak",
+      "slug": "com.cliptools.tewak",
+      "name": "ClipTools",
+      "version": "1.8",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "极简剪切板。",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate",
+        "firmware (>= 15.0)"
+      ],
+      "filename": "debs/com.cliptools.tewak_1.8_iphoneos-arm64e.deb",
+      "size": 135138,
+      "size_label": "132 KB",
+      "sha256": "5bb784b049403302199112f99ef485bc0249b695c6e7adcefe0c44bfc2a0f680",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.cliptools.tewak.md"
+    },
+    {
+      "package": "com.dynamicx.tweak",
+      "slug": "com.dynamicx.tweak",
+      "name": "DynamicX",
+      "version": "1.5.1",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "万物皆上岛",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate",
+        "preferenceloader"
+      ],
+      "filename": "debs/com.dynamicx.tweak_1.5.1_iphoneos-arm64e.deb",
+      "size": 197448,
+      "size_label": "193 KB",
+      "sha256": "bb3ae35dc72f9f75e893d5635442645ccf8d06dabf7ee6f252697bc06732c6a4",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.dynamicx.tweak.md"
+    },
+    {
       "package": "ellekit",
       "slug": "ellekit",
       "name": "ElleKit",
@@ -243,6 +388,29 @@
       "changelog": "depictions/changelogs/com.mlgm.filzapatch.md"
     },
     {
+      "package": "com.bsnh.flashlightislandtap",
+      "slug": "com.bsnh.flashlightislandtap",
+      "name": "FlashlightIslandTap",
+      "version": "1.0.0",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "单击灵动岛手电筒图标直接关闭手电筒，无需二次点击",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.bsnh.flashlightislandtap_1.0.0_iphoneos-arm64e.deb",
+      "size": 3260,
+      "size_label": "3 KB",
+      "sha256": "97667f53c73aec8c0df2111e473d63a3157f470cf3fb69be31063a1117a6e87e",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.bsnh.flashlightislandtap.md"
+    },
+    {
       "package": "cn.zqbb.jailfools",
       "slug": "cn.zqbb.jailfools",
       "name": "JailFools",
@@ -264,6 +432,52 @@
       "sha256": "f2a9f697963a4bd8364958c3cfd64374ddf9700b2bbc7ab5fcefa1a84bddaab6",
       "homepage": "",
       "changelog": "depictions/changelogs/cn.zqbb.jailfools.md"
+    },
+    {
+      "package": "com.hx.120",
+      "slug": "com.hx.120",
+      "name": "MotionX",
+      "version": "2.2",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "满血120赫兹、qq172942805",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.hx.120_2.2_iphoneos-arm64e.deb",
+      "size": 6020,
+      "size_label": "6 KB",
+      "sha256": "9cc469193bf5e8f5b73fbf21ce4f0c2d2036dbccc6e7040f9dd56f1f79c797fb",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.hx.120.md"
+    },
+    {
+      "package": "com.ban.mydock",
+      "slug": "com.ban.mydock",
+      "name": "MyDock",
+      "version": "1.1",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "键盘增强 自用",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.ban.mydock_1.1_iphoneos-arm64e.deb",
+      "size": 4924,
+      "size_label": "5 KB",
+      "sha256": "312951c0dbd07a8871402c3ee50fd89e832b3f982f3d71eb1e958cfb707461de",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.ban.mydock.md"
     },
     {
       "package": "com.82flex.noredirect",
@@ -291,6 +505,78 @@
       "sha256": "08269c1072dc96463903b387657f6fd28c4700f236c04b51e3f6f88d6ae42af4",
       "homepage": "",
       "changelog": "depictions/changelogs/com.82flex.noredirect.md"
+    },
+    {
+      "package": "com.noads.tweka",
+      "slug": "com.noads.tweka",
+      "name": "NoAdsX",
+      "version": "1.3.6",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "去除广告。",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate",
+        "preferenceloader"
+      ],
+      "filename": "debs/com.noads.tweka_1.3.6_iphoneos-arm64e.deb",
+      "size": 1825262,
+      "size_label": "1.7 MB",
+      "sha256": "451d249fc75a03a79f22bf5ef31712f849a1077c566ecd70a030034b1d909304",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.noads.tweka.md"
+    },
+    {
+      "package": "com.notiflyx.tweak",
+      "slug": "com.notiflyx.tweak",
+      "name": "NotiflyX",
+      "version": "1.1",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "横屏弹幕通知",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate",
+        "preferenceloader"
+      ],
+      "filename": "debs/com.notiflyx.tweak_1.1_iphoneos-arm64e.deb",
+      "size": 52864,
+      "size_label": "52 KB",
+      "sha256": "68ce527d0dd8d3138ee6c9ab6e6bd7082f219dbfde616fc7d69cdafe335431d7",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.notiflyx.tweak.md"
+    },
+    {
+      "package": "com.notifydynamicx.tweak",
+      "slug": "com.notifydynamicx.tweak",
+      "name": "Notify DynamicX",
+      "version": "1.2",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "通知上岛",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate",
+        "preferenceloader"
+      ],
+      "filename": "debs/com.notifydynamicx.tweak_1.2_iphoneos-arm64e.deb",
+      "size": 121132,
+      "size_label": "118 KB",
+      "sha256": "91aece86aede1ab7ed9a890351f2ee2173b6eb3850058f5c83905b25e4d75ccc",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.notifydynamicx.tweak.md"
     },
     {
       "package": "dev.theos.orion14",
@@ -360,6 +646,30 @@
       "sha256": "3c9cbbd49afea965457d8be48245df1c798270042482b6281476e0534163a4eb",
       "homepage": "",
       "changelog": "depictions/changelogs/preferenceloader.md"
+    },
+    {
+      "package": "com.quickvox.tweak",
+      "slug": "com.quickvox.tweak",
+      "name": "QuickVox",
+      "version": "1.1",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "录个音吧",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate",
+        "preferenceloader"
+      ],
+      "filename": "debs/com.quickvox.tweak_1.1_iphoneos-arm64e.deb",
+      "size": 62240,
+      "size_label": "61 KB",
+      "sha256": "4c5d2681e4b7c10a1c8912628503a4b4d30034070fec795a633ac4c86f9e8c63",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.quickvox.tweak.md"
     },
     {
       "package": "jp.soh.reprovisions",
@@ -506,6 +816,29 @@
       "changelog": "depictions/changelogs/cn.llld.settingsudid.md"
     },
     {
+      "package": "com.hx.shihua",
+      "slug": "com.hx.shihua",
+      "name": "SilkCursor",
+      "version": "1.0",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "光标丝滑。qq172942805",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.hx.shihua_1.0_iphoneos-arm64e.deb",
+      "size": 3082,
+      "size_label": "3 KB",
+      "sha256": "dbd3eaaedd94bf2946210205e8c444819983763ecf38dc91a0082a0b09455ca2",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.hx.shihua.md"
+    },
+    {
       "package": "com.iosdump.tslite",
       "slug": "com.iosdump.tslite",
       "name": "TSLite(RootHide)",
@@ -527,6 +860,53 @@
       "sha256": "ace8d89da2d864d92577a42509c382f6df2626d2a80378fd5ebc834462585ca4",
       "homepage": "",
       "changelog": "depictions/changelogs/com.iosdump.tslite.md"
+    },
+    {
+      "package": "com.bsnh.touch3ddeblur",
+      "slug": "com.bsnh.touch3ddeblur",
+      "name": "Touch3DDeblur",
+      "version": "1.0",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "3D Touch 长按图标弹出菜单时去除背景毛玻璃模糊，仅保留轻微灰色变暗，关闭时平滑渐隐",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.bsnh.touch3ddeblur_1.0_iphoneos-arm64e.deb",
+      "size": 5458,
+      "size_label": "5 KB",
+      "sha256": "3ac189df96694247148f26826c3d1af5e7903c97c997225ac010adaaa57b3184",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.bsnh.touch3ddeblur.md"
+    },
+    {
+      "package": "com.banshengnianhua.tracex",
+      "slug": "com.banshengnianhua.tracex",
+      "name": "TraceX",
+      "version": "1.0.8",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "可选择目标 App 的原生交互与函数入口追踪工具。记录触摸/View 层级、UIControl 与手势 target/action、页面跳转、NSURLSession/WKWebView 请求和外部 URL。只有明确开启的普通用户 App 才加载重型追踪核心；系统/越狱 App 不加载 TraceXCore。每次目标 App 新进程启动都会重置 Documents/TraceX.log。",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate",
+        "preferenceloader"
+      ],
+      "filename": "debs/com.banshengnianhua.tracex_1.0.8_iphoneos-arm64e.deb",
+      "size": 46636,
+      "size_label": "46 KB",
+      "sha256": "324f354d1dd920b1963992ec66531019e6482820eb6da8918da0312c2ea9f6cf",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.banshengnianhua.tracex.md"
     },
     {
       "package": "com.mallin.tunnelsharevpn",
@@ -626,6 +1006,29 @@
       "sha256": "53a4c31721b536cc3b2652305db2e4ac2ba60fa66f938499d689d89f5d4b69d6",
       "homepage": "",
       "changelog": "depictions/changelogs/com.wcplugins.tweak.roothide.md"
+    },
+    {
+      "package": "com.local.ios27statusbar",
+      "slug": "com.local.ios27statusbar",
+      "name": "iOS27状态栏",
+      "version": "1.3",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "模仿27系统状态栏 信号与Wi-Fi素材来源：Benja Guo  电池源码感谢yaowell提供",
+      "description": "",
+      "maintainer": "半生年华&yaowell&Benja Guo",
+      "author": "半生年华&yaowell&Benja Guo",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.local.ios27statusbar_1.3_iphoneos-arm64e.deb",
+      "size": 18194,
+      "size_label": "18 KB",
+      "sha256": "644174d1365a857c53975bfc0f940d4e47dcc058f2f3b7edc5ce046231ec6b8c",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.local.ios27statusbar.md"
     },
     {
       "package": "com.huayuarc.insulation",
@@ -807,6 +1210,54 @@
       "sha256": "2ba340a0659f8b1c15b8ec9a659a33b692e39b605cc50e7f0492a5d0ce4a7794",
       "homepage": "",
       "changelog": "depictions/changelogs/com.nightwind.rootless-patcher.md"
+    },
+    {
+      "package": "com.example.cccalculator",
+      "slug": "com.example.cccalculator",
+      "name": "控制中心计算器",
+      "version": "1.0",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "控制中心原生系统底部弹窗计算器，支持点外部关闭。",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "firmware (>= 15.0)",
+        "mobilesubstrate",
+        "com.opa334.ccsupport"
+      ],
+      "filename": "debs/com.example.cccalculator_1.0_iphoneos-arm64e.deb",
+      "size": 19324,
+      "size_label": "19 KB",
+      "sha256": "3425d66684d8f13bcb174ab8b30df43c333920de2968fd30683231a5f877caa4",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.example.cccalculator.md"
+    },
+    {
+      "package": "com.bansheng.norecordisland",
+      "slug": "com.bansheng.norecordisland",
+      "name": "禁止录屏岛",
+      "version": "2.0.0",
+      "architecture": "iphoneos-arm64e",
+      "section": "半生华年［一切从简］——RH",
+      "env": "半生华年［一切从简］——RH",
+      "section_label": "半生华年［一切从简］——RH",
+      "summary": "禁止录屏上岛",
+      "description": "",
+      "maintainer": "半生年华",
+      "author": "半生年华",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.bansheng.norecordisland_2.0.0_iphoneos-arm64e.deb",
+      "size": 3986,
+      "size_label": "4 KB",
+      "sha256": "d9b994026b1f747544c66a452cf64bd27b218754b212c2a7f74170d8c4d20e77",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.bansheng.norecordisland.md"
     }
   ]
 }
