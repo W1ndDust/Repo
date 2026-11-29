@@ -86,6 +86,7 @@ Size: 245344
 MD5sum: 893816434b977b856f806b0825580ca9
 SHA1: 31c3728e152dc2e8964f416015cbd03b6f049343
 SHA256: 88a5e2e2f45fbff384a826ab91da3f8478f4bd960afaff644095b7a1cd731519
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/apt.tinyapps.Renet.json
 Description: Fix Network Issue for CN Device
 
 Package: com.nicksworks.roadrunnerreborn
@@ -217,6 +218,7 @@ Installed-Size: 340
 MD5sum: f1cfdb97679bc2b30b2918220ee9351f
 SHA1: 9eef53971a1a30e13cfc2adf3a18b655dd2d9eb2
 SHA256: 7d145977d3fbcd5030564dc429e18f7456c29f92020c36f32e61d4a82418f737
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.opa334.altlist.json
 Description: A modern AppList alternative
 
 Package: com.cannathea.afc2d-arm64e
@@ -239,6 +241,7 @@ Installed-Size: 212
 MD5sum: 4e462efe49097a6fe5f7a0699cc201d4
 SHA1: f16bbbc395ff09169d946b832152822f31967f24
 SHA256: a7ff4383a5cd8356144fbb136b5ca41006de34a90e59abad85621b592fd6cf32
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.cannathea.afc2d-arm64e.json
 Description: Allow full file-system access over USB for all arm64 devices, especially useful for those on RootHide. by Shadow-
 
 Package: ellekit
@@ -276,6 +279,7 @@ Installed-Size: 1220
 MD5sum: 86b1f3a313d1d4f4bbf9aa50ce99c274
 SHA1: 0fb7e6b04357773e9c9250c7156a5fdc1b96f4fd
 SHA256: a2de49957df5c5211ffb7e522ee9e95c020c123979ff4faeb43c70e7c6607400
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/dev.theos.orion14.json
 Description: Runtime for tweaks built using Orion and Swift
 
 Package: com.roothide.patchloader
@@ -292,6 +296,7 @@ Installed-Size: 132
 MD5sum: 50811beb07159320a3606de37b4604dc
 SHA1: a5e692536cf006f32a80be98131c546047405643
 SHA256: ed3d0c2e72865e70166752d8508006a9a32b4d76407fb838a2c485d5e6613d3a
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.roothide.patchloader.json
 Description: RootHide Dynamic Patches Loader
 
 Package: preferenceloader
@@ -308,6 +313,7 @@ Installed-Size: 340
 MD5sum: 621ec4c3191efae712a22fcd72233690
 SHA1: e691ab207e6a9af4a432af3e53432d83e94d72a7
 SHA256: 3c9cbbd49afea965457d8be48245df1c798270042482b6281476e0534163a4eb
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/preferenceloader.json
 Description: load preferences in style
 
 Package: cn.zqbb.inject.manager
@@ -324,6 +330,7 @@ Installed-Size: 928
 MD5sum: 9861e3ff6b4ec469c7e442723a7b5fff
 SHA1: 197a00e3c47b333f7853d9d9c2c4fd329306ce5a
 SHA256: 3165a2e9dab634734a6f9c084665a18fc4866c9843065c40895a93a1a23548ec
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/cn.zqbb.inject.manager.json
 Description: Configuare RootHide's Features
 
 Package: com.roothide.manager
@@ -340,6 +347,7 @@ Installed-Size: 1144
 MD5sum: fa1c8627198b9814b887fdb250ac873d
 SHA1: 65fa0038df7965e63737ed204ec263fdfd11523b
 SHA256: 0ece665e49d20b214944492c2711ca1c497017ef8c0477c58e1b99feb717615e
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.roothide.manager.json
 Description: Configuare RootHide's Features
 
 Package: ios-debugserver
@@ -355,6 +363,7 @@ Size: 142388
 MD5sum: 0b4a8c8f420708d17b5882945e19e1cd
 SHA1: f475e9e089e53a3722ccda029f9149871f3dd4cc
 SHA256: 3865da33c4e40939bc521c3a21cce91da6a9d6016984b6063a130d91d977435a
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/ios-debugserver.json
 Description: An awesome tool of some sort!!
 
 Package: com.opa334.libsandy
@@ -371,6 +380,7 @@ Installed-Size: 468
 MD5sum: 288946aff58fc1d2a9ec4ab4da6b0d30
 SHA1: 30a1d53cf5f8095a5fa9eacf07707aaf1d213f63
 SHA256: 81a1eeb17480b6ee200f8f4bf815892e6f58cc55f5aea6d7abe899db11da4bb5
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.opa334.libsandy.json
 Description: Securely extend the sandbox of system processes and user applications
 
 Package: org.coolstar.libhooker
@@ -408,6 +418,7 @@ Installed-Size: 168
 MD5sum: 42f1842748252a4a2af0404210cf97cc
 SHA1: bfa2a221754b8ac0c2fad47c838f0407a280543b
 SHA256: 721fe9211378550280a7ef421292c27cf88e56e8dc1c2c28178bb4d5cac97dc1
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.opa334.libundirect.json
 Description: Patchfinder and rebinder for objc_direct methods
 
 Package: oldabi-stub
@@ -426,6 +437,7 @@ Installed-Size: 0
 MD5sum: 6afccebad4e207ec93c9cf34b42d4518
 SHA1: c7d1710e055889fb99cd46d69ee1ec241e9fad1a
 SHA256: 4ae0b70990695194f2625fcb8cb4d03e5b2824f36b47422d9d0195de62a2a0ae
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/oldabi-stub.json
 Description: oldabi stub for arm64 devices
  .
  This package does nothing, it just provides a stub for oldabi on arm64 to be able to install tweaks with broken dependencies.
@@ -444,6 +456,7 @@ Installed-Size: 196
 MD5sum: 49bb49ace19739c2f587c25415a56fa9
 SHA1: 526fc155f564bba96df09d78daa91718fc9f89dd
 SHA256: 58be5b680a5d5ca0491b9ac04740f5b15f77e4d45f6c5341c322500aa1de7dbe
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.yourcompany.paidtest.json
 Description: An awesome tool of some sort!!
 
 Package: rootless-compat
@@ -478,6 +491,7 @@ Installed-Size: 168
 MD5sum: 4f9a83453faf0c24d0279de8e2654b93
 SHA1: 79c9c763c0a2d65aec6eab4262ad518cec624f2f
 SHA256: 2ba340a0659f8b1c15b8ec9a659a33b692e39b605cc50e7f0492a5d0ce4a7794
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.nightwind.rootless-patcher.json
 Description: A CLI rootful to rootless patcher.
  Utilizes a technique that does not require Xina-style symlinks.
 
