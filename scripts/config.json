@@ -13,7 +13,7 @@
   "icon": "CydiaIcon.png",
   "sections": [
     "RootLess Packages",
-    "RootHide Packages",
+    "RootHide",
     "Application",
     "System",
     "TrollStore",
