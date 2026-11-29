@@ -6,6 +6,7 @@
     "sections": [
       "RootLess Packages",
       "RootHide Packages",
+      "Application",
       "System",
       "TrollStore"
     ],
@@ -16,6 +17,7 @@
     "by_section": {
       "RootLess Packages": 1,
       "RootHide Packages": 11,
+      "Application": 0,
       "System": 16,
       "TrollStore": 4
     }
