@@ -64,6 +64,7 @@ Size: 1089500
 MD5sum: d9d3b43e870be30af1f628a186d4d331
 SHA1: 1719b8eb7c957c4e41b053262505be11b2178822
 SHA256: 4741e052a1829c766e09451ef625197c5a30b43320b648ff7eb44ee9831dda02
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.sini.icleanerpro.json
 Description: 破解版iOS系统清理工具，默认简体中文。
  iOS 17 适配版：移除「尚未官方支持 iOS 17」启动弹窗，版本支持上限提高到 iOS 17.x。
  其余文件与 7.10.0 原版完全一致（仅 iCleaner 主程序 1 字节改动 + CPU 页哈希重算）。
