@@ -16,6 +16,23 @@ SHA256: 63ec3ff8f23f30c8b8bd5af7628b78affc75b8f905872c096f6fb339aa7dce2f
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.tigisoftware.filza64bit.json
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 
+Package: cn.llld.ql
+Name: QL 清理
+Version: 1.3.12
+Architecture: iphoneos-arm64e
+Section: Application
+Maintainer: 来了老弟
+Author: 来了老弟
+Depends: firmware (>= 14.0)
+Tag: purpose::uikit, compatible::ios14
+Filename: ./debs/cn.llld.ql_1.3.12_iphoneos-arm64e.deb
+Size: 380542
+Installed-Size: 860
+MD5sum: 250c89c0bcceb10561a2382976509549
+SHA1: 2fff7a1c9ab473a496f87d497ba2f93a0216bde7
+SHA256: cf430fe56f936d46ef37c74bd0340f79fb287952de9876c21651a63a9f280317
+Description: 越狱 iOS 桌面清理工具：扫描 App 缓存与临时文件、按应用单独清理、明细左滑清理缓存/临时、可跳过后缀、清理短信与 Safari 书签、系统垃圾（系统缓存/相册缩略图/日志/残留数据）
+
 Package: org.coolstar.sileo
 Name: Sileo
 Version: 2.5.1-19
