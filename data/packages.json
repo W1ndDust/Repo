@@ -817,7 +817,7 @@
       "package": "org.coolstar.sileo",
       "slug": "org.coolstar.sileo",
       "name": "Sileo",
-      "version": "2.5.1-18",
+      "version": "2.5.1-19",
       "architecture": "iphoneos-arm64e",
       "section": "Application",
       "env": "Application",
@@ -834,10 +834,10 @@
         "apt (>= 1.8.2)",
         "libzstd1"
       ],
-      "filename": "debs/org.coolstar.sileo_2.5.1-18_iphoneos-arm64e.deb",
-      "size": 3525904,
-      "size_label": "3.4 MB",
-      "sha256": "f19801ac30228147afa5ec0cb71eb24a8f8e3fe0578f68039e7b111c46aed484",
+      "filename": "debs/org.coolstar.sileo_2.5.1-19_iphoneos-arm64e.deb",
+      "size": 3438104,
+      "size_label": "3.3 MB",
+      "sha256": "df36bc9b1e938fabd5d5fc2f2af5d93e4ac63d60f41dc2c8cf93d100f3bee8b5",
       "homepage": "",
       "changelog": "depictions/changelogs/org.coolstar.sileo.md"
     },

@@ -18,17 +18,17 @@ Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This v
 
 Package: org.coolstar.sileo
 Name: Sileo
-Version: 2.5.1-18
+Version: 2.5.1-19
 Architecture: iphoneos-arm64e
 Section: Application
 Maintainer: wwg151 <wwg151@users.noreply.github.com>
 Author: wwg151 <wwg151@users.noreply.github.com>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Filename: ./debs/org.coolstar.sileo_2.5.1-18_iphoneos-arm64e.deb
-Size: 3525904
-MD5sum: 171aed9f7f2c0c2bd0e2e3b0367ad506
-SHA1: 08e372ea93223295f77bf04610be844ef139dfed
-SHA256: f19801ac30228147afa5ec0cb71eb24a8f8e3fe0578f68039e7b111c46aed484
+Filename: ./debs/org.coolstar.sileo_2.5.1-19_iphoneos-arm64e.deb
+Size: 3438104
+MD5sum: f42651067ddc47a60696a93f3b97045b
+SHA1: 15602e85f2725963e86198382365b6b45312e1cf
+SHA256: df36bc9b1e938fabd5d5fc2f2af5d93e4ac63d60f41dc2c8cf93d100f3bee8b5
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/org.coolstar.sileo.json
 Description: A modern APT package manager frontend
 
