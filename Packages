@@ -31,6 +31,7 @@ Installed-Size: 860
 MD5sum: 250c89c0bcceb10561a2382976509549
 SHA1: 2fff7a1c9ab473a496f87d497ba2f93a0216bde7
 SHA256: cf430fe56f936d46ef37c74bd0340f79fb287952de9876c21651a63a9f280317
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/cn.llld.ql.json
 Description: 越狱 iOS 桌面清理工具：扫描 App 缓存与临时文件、按应用单独清理、明细左滑清理缓存/临时、可跳过后缀、清理短信与 Safari 书签、系统垃圾（系统缓存/相册缩略图/日志/残留数据）
 
 Package: org.coolstar.sileo
