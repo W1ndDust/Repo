@@ -1,0 +1,27 @@
+{
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "破解版iOS系统清理工具，默认简体中文。\n\niOS 17 适配版：移除「尚未官方支持 iOS 17」启动弹窗，版本支持上限提高到 iOS 17.x。\n其余文件与 7.10.0 原版完全一致（仅 iCleaner 主程序 1 字节改动 + CPU 页哈希重算）。",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "tabname": "更新日志",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "暂无更新日志。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

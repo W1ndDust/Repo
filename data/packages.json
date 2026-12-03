@@ -13,9 +13,9 @@
     "labels": {}
   },
   "stats": {
-    "total": 53,
+    "total": 55,
     "by_section": {
-      "Application": 2,
+      "Application": 4,
       "System": 16,
       "TrollStore": 4,
       "半生华年 [一切从简]": 19,
@@ -646,6 +646,29 @@
       "changelog": "depictions/changelogs/preferenceloader.md"
     },
     {
+      "package": "cn.llld.ql",
+      "slug": "cn.llld.ql",
+      "name": "QL 清理",
+      "version": "1.3.12",
+      "architecture": "iphoneos-arm64e",
+      "section": "Application",
+      "env": "Application",
+      "section_label": "Application",
+      "summary": "越狱 iOS 桌面清理工具：扫描 App 缓存与临时文件、按应用单独清理、明细左滑清理缓存/临时、可跳过后缀、清理短信与 Safari 书签、系统垃圾（系统缓存/相册缩略图/日志/残留数据）",
+      "description": "",
+      "maintainer": "来了老弟",
+      "author": "来了老弟",
+      "depends": [
+        "firmware (>= 14.0)"
+      ],
+      "filename": "debs/cn.llld.ql_1.3.12_iphoneos-arm64e.deb",
+      "size": 380542,
+      "size_label": "372 KB",
+      "sha256": "cf430fe56f936d46ef37c74bd0340f79fb287952de9876c21651a63a9f280317",
+      "homepage": "",
+      "changelog": "depictions/changelogs/cn.llld.ql.md"
+    },
+    {
       "package": "com.quickvox.tweak",
       "slug": "com.quickvox.tweak",
       "name": "QuickVox",
@@ -1033,6 +1056,31 @@
       "sha256": "cb6163de915679cbe6126a499a0bbe22c28343efc0282c508bd5e09d7bd69ce7",
       "homepage": "",
       "changelog": "depictions/changelogs/com.wcplugins.tweak.roothide.md"
+    },
+    {
+      "package": "com.sini.icleanerpro",
+      "slug": "com.sini.icleanerpro",
+      "name": "iCleaner Pro",
+      "version": "7.10.0-1",
+      "architecture": "iphoneos-arm64e",
+      "section": "Application",
+      "env": "Application",
+      "section_label": "Application",
+      "summary": "破解版iOS系统清理工具，默认简体中文。",
+      "description": "iOS 17 适配版：移除「尚未官方支持 iOS 17」启动弹窗，版本支持上限提高到 iOS 17.x。\n其余文件与 7.10.0 原版完全一致（仅 iCleaner 主程序 1 字节改动 + CPU 页哈希重算）。",
+      "maintainer": "Rein",
+      "author": "Ivano Bilenchi",
+      "depends": [
+        "firmware (>= 4.0)",
+        "findutils",
+        "apt | apt7"
+      ],
+      "filename": "debs/com.sini.icleanerpro_7.10.0-1_iphoneos-arm64e.deb",
+      "size": 1089500,
+      "size_label": "1.0 MB",
+      "sha256": "4741e052a1829c766e09451ef625197c5a30b43320b648ff7eb44ee9831dda02",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.sini.icleanerpro.md"
     },
     {
       "package": "com.local.ios27statusbar",

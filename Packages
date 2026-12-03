@@ -16,6 +16,24 @@ SHA256: 63ec3ff8f23f30c8b8bd5af7628b78affc75b8f905872c096f6fb339aa7dce2f
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.tigisoftware.filza64bit.json
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 
+Package: cn.llld.ql
+Name: QL 清理
+Version: 1.3.12
+Architecture: iphoneos-arm64e
+Section: Application
+Maintainer: 来了老弟
+Author: 来了老弟
+Depends: firmware (>= 14.0)
+Tag: purpose::uikit, compatible::ios14
+Filename: ./debs/cn.llld.ql_1.3.12_iphoneos-arm64e.deb
+Size: 380542
+Installed-Size: 860
+MD5sum: 250c89c0bcceb10561a2382976509549
+SHA1: 2fff7a1c9ab473a496f87d497ba2f93a0216bde7
+SHA256: cf430fe56f936d46ef37c74bd0340f79fb287952de9876c21651a63a9f280317
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/cn.llld.ql.json
+Description: 越狱 iOS 桌面清理工具：扫描 App 缓存与临时文件、按应用单独清理、明细左滑清理缓存/临时、可跳过后缀、清理短信与 Safari 书签、系统垃圾（系统缓存/相册缩略图/日志/残留数据）
+
 Package: org.coolstar.sileo
 Name: Sileo
 Version: 2.5.1-19
@@ -31,6 +49,25 @@ SHA1: 15602e85f2725963e86198382365b6b45312e1cf
 SHA256: df36bc9b1e938fabd5d5fc2f2af5d93e4ac63d60f41dc2c8cf93d100f3bee8b5
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/org.coolstar.sileo.json
 Description: A modern APT package manager frontend
+
+Package: com.sini.icleanerpro
+Name: iCleaner Pro
+Version: 7.10.0-1
+Architecture: iphoneos-arm64e
+Section: Application
+Maintainer: Rein
+Author: Ivano Bilenchi
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: ./debs/com.sini.icleanerpro_7.10.0-1_iphoneos-arm64e.deb
+Size: 1089500
+MD5sum: d9d3b43e870be30af1f628a186d4d331
+SHA1: 1719b8eb7c957c4e41b053262505be11b2178822
+SHA256: 4741e052a1829c766e09451ef625197c5a30b43320b648ff7eb44ee9831dda02
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.sini.icleanerpro.json
+Description: 破解版iOS系统清理工具，默认简体中文。
+ iOS 17 适配版：移除「尚未官方支持 iOS 17」启动弹窗，版本支持上限提高到 iOS 17.x。
+ 其余文件与 7.10.0 原版完全一致（仅 iCleaner 主程序 1 字节改动 + CPU 页哈希重算）。
 
 Package: com.opa334.altlist
 Name: AltList
