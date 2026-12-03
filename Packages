@@ -947,6 +947,23 @@ SHA256: cb6163de915679cbe6126a499a0bbe22c28343efc0282c508bd5e09d7bd69ce7
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.wcplugins.tweak.roothide.json
 Description: 微信插件管理：外观自定义、拖动排序、显隐与重命名。
 
+Package: com.mallin.wifistrongest
+Name: WiFi 自动优选
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tools
+Maintainer: Mallin
+Author: Mallin
+Depends: firmware (>= 16.0), preferenceloader
+Tag: role::enduser
+Filename: ./debs/com.mallin.wifistrongest_1.0.0_iphoneos-arm64e.deb
+Size: 261310
+Installed-Size: 1060
+MD5sum: 5c845b1d9c745f38e47f94b392ef7a1f
+SHA1: 660ec94e49f740db5b12ade38d05592df8e13140
+SHA256: c698d9be6d8c7e4321a974122c3c7beda0af22167cf9e8e3a74a8cd960bda53f
+Description: WiFi自动优选：在已保存连接过的WiFi里面自动选择最强信号的的WiFi连接，当前只有一个WiFi且信号或者无网络时则自动切换到蜂窝网络！
+
 Package: com.huayuarc.insulation
 Name: insulation
 Version: 1.0.27

@@ -13,13 +13,13 @@
     "labels": {}
   },
   "stats": {
-    "total": 54,
+    "total": 55,
     "by_section": {
       "Application": 4,
       "System": 16,
       "TrollStore": 4,
       "半生华年 [一切从简]": 19,
-      "Tools": 11
+      "Tools": 12
     }
   },
   "packages": [
@@ -1032,6 +1032,30 @@
       "sha256": "cb6163de915679cbe6126a499a0bbe22c28343efc0282c508bd5e09d7bd69ce7",
       "homepage": "",
       "changelog": "depictions/changelogs/com.wcplugins.tweak.roothide.md"
+    },
+    {
+      "package": "com.mallin.wifistrongest",
+      "slug": "com.mallin.wifistrongest",
+      "name": "WiFi 自动优选",
+      "version": "1.0.0",
+      "architecture": "iphoneos-arm64e",
+      "section": "Tools",
+      "env": "Tools",
+      "section_label": "Tools",
+      "summary": "WiFi自动优选：在已保存连接过的WiFi里面自动选择最强信号的的WiFi连接，当前只有一个WiFi且信号或者无网络时则自动切换到蜂窝网络！",
+      "description": "",
+      "maintainer": "Mallin",
+      "author": "Mallin",
+      "depends": [
+        "firmware (>= 16.0)",
+        "preferenceloader"
+      ],
+      "filename": "debs/com.mallin.wifistrongest_1.0.0_iphoneos-arm64e.deb",
+      "size": 261310,
+      "size_label": "255 KB",
+      "sha256": "c698d9be6d8c7e4321a974122c3c7beda0af22167cf9e8e3a74a8cd960bda53f",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.mallin.wifistrongest.md"
     },
     {
       "package": "com.sini.icleanerpro",
