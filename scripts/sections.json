@@ -53,5 +53,9 @@
   "org.coolstar.sileo": "Application",
   "cn.llld.ql": "Application",
   "com.sini.icleanerpro": "Application",
+<<<<<<< HEAD
   "com.mallin.wifistrongest": "Tools"
+=======
+  "com.wind.vbguard": "Tools"
+>>>>>>> dde58a2c466786cd883316fcaf027d96c7c65039
 }

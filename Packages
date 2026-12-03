@@ -931,6 +931,23 @@ SHA256: e4bf2b6d34738af08597d582066308030f5f8eb52f5c8cddc0107ec2e8004ded
 SileoDepiction: https://w1nddust.github.io/Repo/depictions/iya.banana.vehiclemotioncues.json
 Description: Reverse-derived Vehicle Motion Cues for iOS 17.
 
+Package: com.wind.vbguard
+Name: VoiceBanking iCloud 拦截
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Section: Tools
+Maintainer: WindDust
+Author: WindDust
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: ./debs/com.wind.vbguard_0.0.1_iphoneos-arm64e.deb
+Size: 6992
+Installed-Size: 88
+MD5sum: 8cee33fc55f7987742e9925f3a6cab63
+SHA1: bb12d8a985a4cca8b4e05570d10ead36e44fff06
+SHA256: a6fdd2cf7ce08cbbcd4d76b3cdc90bdc5fac59eb6a745314f2cdf0b1ab1a9d40
+SileoDepiction: https://w1nddust.github.io/Repo/depictions/com.wind.vbguard.json
+Description: 阻止高系统版本残留的个人声音的 iCloud 记录被导入本机，避免 SiriAUSP 与设置崩溃。
+
 Package: com.wcplugins.tweak.roothide
 Name: WCPlugins
 Version: 2.1
