@@ -13,13 +13,13 @@
     "labels": {}
   },
   "stats": {
-    "total": 52,
+    "total": 53,
     "by_section": {
       "Application": 2,
       "System": 16,
       "TrollStore": 4,
       "半生华年 [一切从简]": 19,
-      "Tools": 11
+      "Tools": 12
     }
   },
   "packages": [
@@ -986,6 +986,30 @@
       "sha256": "e4bf2b6d34738af08597d582066308030f5f8eb52f5c8cddc0107ec2e8004ded",
       "homepage": "",
       "changelog": "depictions/changelogs/iya.banana.vehiclemotioncues.md"
+    },
+    {
+      "package": "com.wind.vbguard",
+      "slug": "com.wind.vbguard",
+      "name": "VoiceBanking iCloud 拦截",
+      "version": "0.0.1",
+      "architecture": "iphoneos-arm64e",
+      "section": "Tools",
+      "env": "Tools",
+      "section_label": "Tools",
+      "summary": "阻止高系统版本残留的个人声音的 iCloud 记录被导入本机，避免 SiriAUSP 与设置崩溃。",
+      "description": "",
+      "maintainer": "WindDust",
+      "author": "WindDust",
+      "depends": [
+        "firmware (>= 16.0)",
+        "mobilesubstrate"
+      ],
+      "filename": "debs/com.wind.vbguard_0.0.1_iphoneos-arm64e.deb",
+      "size": 6992,
+      "size_label": "7 KB",
+      "sha256": "a6fdd2cf7ce08cbbcd4d76b3cdc90bdc5fac59eb6a745314f2cdf0b1ab1a9d40",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.wind.vbguard.md"
     },
     {
       "package": "com.wcplugins.tweak.roothide",
