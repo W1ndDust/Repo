@@ -13,13 +13,13 @@
     "labels": {}
   },
   "stats": {
-    "total": 56,
+    "total": 57,
     "by_section": {
       "Application": 4,
       "System": 16,
       "TrollStore": 4,
       "半生华年 [一切从简]": 19,
-      "Tools": 13
+      "Tools": 14
     }
   },
   "packages": [
@@ -215,6 +215,29 @@
       "sha256": "5739e2d26753950cd3986ed35ff0c348f3635e71e65962fb3289836dc39bf94d",
       "homepage": "",
       "changelog": "depictions/changelogs/com.c18.nativecontextmenu.p15.md"
+    },
+    {
+      "package": "com.sini.ccautobrightness",
+      "slug": "com.sini.ccautobrightness",
+      "name": "CCAutoBrightness",
+      "version": "1.0.0-1",
+      "architecture": "iphoneos-arm64e",
+      "section": "Tools",
+      "env": "Tools",
+      "section_label": "Tools",
+      "summary": "控制中心自动亮度模块",
+      "description": "",
+      "maintainer": "Mr.Zhang <mr_zhang_00@163.com>",
+      "author": "Mr.Zhang <mr_zhang_00@163.com>",
+      "depends": [
+        "com.opa334.ccsupport"
+      ],
+      "filename": "debs/com.sini.ccautobrightness_1.0.0-1_iphoneos-arm64e.deb",
+      "size": 18208,
+      "size_label": "18 KB",
+      "sha256": "3d1235a08f1dac0670f731cd72a682f2ecced10b18e8d6850cccefe066c8e6bb",
+      "homepage": "",
+      "changelog": "depictions/changelogs/com.sini.ccautobrightness.md"
     },
     {
       "package": "com.local.cleandrawer",
@@ -1061,23 +1084,23 @@
       "package": "com.mallin.wifistrongest",
       "slug": "com.mallin.wifistrongest",
       "name": "WiFi 自动优选",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "architecture": "iphoneos-arm64e",
       "section": "Tools",
       "env": "Tools",
       "section_label": "Tools",
-      "summary": "WiFi自动优选：在已保存连接过的WiFi里面自动选择最强信号的的WiFi连接，当前只有一个WiFi且信号或者无网络时则自动切换到蜂窝网络！",
-      "description": "",
+      "summary": "1. 支持免费试用 1 小时，并提供正式授权管理；",
+      "description": "2. 免费试用正常后再购买；\n3. 基本功能：在已保存连接过的WiFi里面根据“方案“规则自动选择连接（包含蜂窝网络）；\n4. 方案1：支持“最强 WiFi：发现更强信号的 WiFi，自动切换”\n5. 方案2：支持“首选 WiFi：可用时保持，变弱切换，恢复切回”；\n6. ☆增加信号雷达图☆；\n7. 作者QQ：523635737\n8. 插件源：插件源  https://mallinrepo.pages.dev",
       "maintainer": "Mallin",
       "author": "Mallin",
       "depends": [
         "firmware (>= 16.0)",
         "preferenceloader"
       ],
-      "filename": "debs/com.mallin.wifistrongest_1.0.0_iphoneos-arm64e.deb",
-      "size": 261310,
-      "size_label": "255 KB",
-      "sha256": "c698d9be6d8c7e4321a974122c3c7beda0af22167cf9e8e3a74a8cd960bda53f",
+      "filename": "debs/com.mallin.wifistrongest_2.0.0_iphoneos-arm64e.deb",
+      "size": 343800,
+      "size_label": "336 KB",
+      "sha256": "1325676bf4292f0cae92c6addafa38936350416c1624e702b362715f539e8707",
       "homepage": "",
       "changelog": "depictions/changelogs/com.mallin.wifistrongest.md"
     },
