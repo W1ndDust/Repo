@@ -7,7 +7,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "WiFi自动优选：在已保存连接过的WiFi里面自动选择最强信号的的WiFi连接，当前只有一个WiFi且信号或者无网络时则自动切换到蜂窝网络！",
+          "markdown": "1. 支持免费试用 1 小时，并提供正式授权管理；\n\n2. 免费试用正常后再购买；\n3. 基本功能：在已保存连接过的WiFi里面根据“方案“规则自动选择连接（包含蜂窝网络）；\n4. 方案1：支持“最强 WiFi：发现更强信号的 WiFi，自动切换”\n5. 方案2：支持“首选 WiFi：可用时保持，变弱切换，恢复切回”；\n6. ☆增加信号雷达图☆；\n7. 作者QQ：523635737\n8. 插件源：插件源  https://mallinrepo.pages.dev",
           "useSpacing": true
         }
       ]
