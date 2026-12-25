@@ -7,7 +7,8 @@
   "version": "1.0",
   "architectures": [
     "iphoneos-arm64",
-    "iphoneos-arm"
+    "iphoneos-arm",
+    "iphoneos-arm64e"
   ],
   "base_url": "https://w1nddust.github.io/Repo/",
   "icon": "CydiaIcon.png",
